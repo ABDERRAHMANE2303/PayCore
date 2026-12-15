@@ -12,6 +12,12 @@ The full v1 technical specification:
 
 The specification can also be used as a practical Spring Boot exercise covering REST APIs, JPA, validation, transactions, domain modeling, and exception handling.
 
+## Benchmark data
+
+For a large, opt-in dataset, run [`scripts/seed-benchmark.sql`](scripts/seed-benchmark.sql) against the PayCore PostgreSQL database. It generates 10,000 customers, 1,000 merchants, 1,000,000 payments, and about 1,070,000 transactions using deterministic IDs and payment/refund states consistent with the processor rules. It is separate from the small `data.sql` fixture and does not run at application startup.
+
+See [Benchmark data](docs/benchmark-data.md) for commands and details.
+
 Reference sheets used while building the project:
 
 - [Java](docs/sheets/JAVA.md)
